@@ -1,0 +1,14 @@
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\bin\Debug\net8.0\Task-2-C#-Adv.exe
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\bin\Debug\net8.0\Task-2-C#-Adv.deps.json
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\bin\Debug\net8.0\Task-2-C#-Adv.runtimeconfig.json
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\bin\Debug\net8.0\Task-2-C#-Adv.dll
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\bin\Debug\net8.0\Task-2-C#-Adv.pdb
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\obj\Debug\net8.0\Task-2-C#-Adv.GeneratedMSBuildEditorConfig.editorconfig
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\obj\Debug\net8.0\Task-2-C#-Adv.AssemblyInfoInputs.cache
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\obj\Debug\net8.0\Task-2-C#-Adv.AssemblyInfo.cs
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\obj\Debug\net8.0\Task-2-C#-Adv.csproj.CoreCompileInputs.cache
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\obj\Debug\net8.0\Task-2-C#-Adv.dll
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\obj\Debug\net8.0\refint\Task-2-C#-Adv.dll
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\obj\Debug\net8.0\Task-2-C#-Adv.pdb
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\obj\Debug\net8.0\Task-2-C#-Adv.genruntimeconfig.cache
+I:\vs projects c#\project-2\Task-2-C#-Adv\Task-2-C#-Adv\obj\Debug\net8.0\ref\Task-2-C#-Adv.dll
